@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Support Me</title>
+  <meta name="description" content="Ways to support: Stripe, Razorpay, UPI.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="/">My Simple Site</a></h1>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/posts/hello-world.html">Posts</a>
+        <a href="/support.html">Support Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <h2>Support My Work 💖</h2>
+    <p>Pick any option below. Replace the placeholder links with your real payment links.</p>
+
+    <div class="card">
+      <h3>Pay with Card (Stripe)</h3>
+      <p>Create a Stripe <strong>Payment Link</strong> in your Stripe Dashboard and paste it here.</p>
+      <p><a class="button" href="https://buy.stripe.com/your-payment-link" target="_blank" rel="noopener">Pay via Stripe</a></p>
+    </div>
+
+    <div class="card">
+      <h3>UPI / Cards (Razorpay)</h3>
+      <p>Create a Razorpay <strong>Payment Page or Link</strong>, then paste it below.</p>
+      <p><a class="button" href="https://rzp.io/l/your-razorpay-link" target="_blank" rel="noopener">Pay via Razorpay</a></p>
+    </div>
+
+    <div class="card">
+      <h3>Direct UPI</h3>
+      <p>Replace <code>your-upi-id@bank</code> with your UPI ID. This link opens UPI apps on mobile.</p>
+      <p><a class="button" href="upi://pay?pa=your-upi-id@bank&pn=Your%20Name&cu=INR&tn=Support%20my%20work">Pay via UPI App</a></p>
+      <p><small>Tip: You can also add a QR image to this page later.</small></p>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. Built with GitHub Pages.</p>
+    </div>
+  </footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>

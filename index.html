@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>My Simple Site</title>
+  <meta name="description" content="A simple website hosted for free on GitHub Pages.">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container">
+      <h1 class="logo"><a href="/">My Simple Site</a></h1>
+      <nav class="nav">
+        <a href="/">Home</a>
+        <a href="/posts/hello-world.html">Posts</a>
+        <a href="/support.html">Support Me</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h2>Welcome 👋</h2>
+      <p>This is a free website running on <strong>GitHub Pages</strong>. You can edit this text in <code>index.html</code>.</p>
+      <p>
+        • Create posts inside the <code>/posts</code> folder<br>
+        • Share your links on this page<br>
+        • Let people support you via cards/UPI using <a href="/support.html">Support Me</a>
+      </p>
+    </section>
+
+    <section>
+      <h3>Latest Post</h3>
+      <div class="card">
+        <h4><a href="/posts/hello-world.html">Hello World — My First Post</a></h4>
+        <p>A sample post to show how blogging works with static pages. Duplicate it for your own posts.</p>
+        <a class="button" href="/posts/hello-world.html">Read Post</a>
+      </div>
+    </section>
+
+    <section>
+      <h3>Useful Links</h3>
+      <ul class="links">
+        <li><a href="https://github.com/yourusername" target="_blank" rel="noopener">My GitHub</a></li>
+        <li><a href="https://instagram.com/yourhandle" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://linktr.ee/yourhandle" target="_blank" rel="noopener">All My Links</a></li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Your Name. Built with GitHub Pages.</p>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
